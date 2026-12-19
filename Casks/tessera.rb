@@ -1,6 +1,6 @@
 cask "tessera" do
   version "0.1.0"
-  sha256 "4661e080f31ee2019557ef33eefc2d473a80135b37e16340f3ec54bb776ec66e"
+  sha256 "fb46d2fdb81e6aa44f2edf9ae1e04ab8c5ccd1091979efca2a2cc9f10afb59eb"
 
   url "https://assets.jojo.dev.br/tessera/#{version}/Tessera-#{version}-osx-arm64.dmg"
   name "Tessera"
